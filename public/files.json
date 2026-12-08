@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-07T05:24:19Z",
+  "updated_at": "2026-12-08T09:09:06Z",
   "projects": [
     {
       "name": "MetaCubeX/meta-rules-dat",
       "description": "GeoIP / GeoSite Database",
       "license": "GPL-3.0",
       "path": "meta-rules-dat",
-      "total_size": 73167409,
+      "total_size": 73160353,
       "files": [
-        {"name": "BundleMRS.7z", "size": 9482783},
+        {"name": "BundleMRS.7z", "size": 9475727},
         {"name": "BundleMRS.7z.sha256sum", "size": 79},
         {"name": "GeoLite2-ASN.mmdb", "size": 9099229},
         {"name": "GeoLite2-ASN.mmdb.sha256sum", "size": 84},
@@ -43,7 +43,7 @@
       "description": "Rule Sets (RULE-SET)",
       "license": "GPL-3.0",
       "path": "clash-rules",
-      "total_size": 9203798,
+      "total_size": 9247744,
       "files": [
         {"name": "apple.txt", "size": 5424},
         {"name": "apple.txt.sha256sum", "size": 76},
@@ -67,7 +67,7 @@
         {"name": "private.txt.sha256sum", "size": 78},
         {"name": "proxy.txt", "size": 622062},
         {"name": "proxy.txt.sha256sum", "size": 76},
-        {"name": "reject.txt", "size": 6075018},
+        {"name": "reject.txt", "size": 6118964},
         {"name": "reject.txt.sha256sum", "size": 77},
         {"name": "telegramcidr.txt", "size": 274},
         {"name": "telegramcidr.txt.sha256sum", "size": 83},
@@ -80,11 +80,11 @@
       "description": "Android CN Apps & Games Direct Rule Sets",
       "license": "AGPL-3.0",
       "path": "direct-android-ruleset",
-      "total_size": 437477,
+      "total_size": 435888,
       "files": [
-        {"name": "APP.mutated.yaml", "size": 172711},
+        {"name": "APP.mutated.yaml", "size": 171222},
         {"name": "APP.mutated.yaml.sha256sum", "size": 83},
-        {"name": "GAME.mutated.yaml", "size": 264599},
+        {"name": "GAME.mutated.yaml", "size": 264499},
         {"name": "GAME.mutated.yaml.sha256sum", "size": 84}
       ]
     },
