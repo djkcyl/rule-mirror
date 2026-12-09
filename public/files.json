@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-08T09:09:06Z",
+  "updated_at": "2026-12-09T08:44:36Z",
   "projects": [
     {
       "name": "MetaCubeX/meta-rules-dat",
       "description": "GeoIP / GeoSite Database",
       "license": "GPL-3.0",
       "path": "meta-rules-dat",
-      "total_size": 73160353,
+      "total_size": 73143377,
       "files": [
-        {"name": "BundleMRS.7z", "size": 9475727},
+        {"name": "BundleMRS.7z", "size": 9458751},
         {"name": "BundleMRS.7z.sha256sum", "size": 79},
         {"name": "GeoLite2-ASN.mmdb", "size": 9099229},
         {"name": "GeoLite2-ASN.mmdb.sha256sum", "size": 84},
@@ -43,7 +43,7 @@
       "description": "Rule Sets (RULE-SET)",
       "license": "GPL-3.0",
       "path": "clash-rules",
-      "total_size": 9247744,
+      "total_size": 9240655,
       "files": [
         {"name": "apple.txt", "size": 5424},
         {"name": "apple.txt.sha256sum", "size": 76},
@@ -51,7 +51,7 @@
         {"name": "applications.txt.sha256sum", "size": 83},
         {"name": "cncidr.txt", "size": 119145},
         {"name": "cncidr.txt.sha256sum", "size": 77},
-        {"name": "direct.txt", "size": 2261199},
+        {"name": "direct.txt", "size": 2243520},
         {"name": "direct.txt.sha256sum", "size": 77},
         {"name": "gfw.txt", "size": 96240},
         {"name": "gfw.txt.sha256sum", "size": 74},
@@ -67,7 +67,7 @@
         {"name": "private.txt.sha256sum", "size": 78},
         {"name": "proxy.txt", "size": 622062},
         {"name": "proxy.txt.sha256sum", "size": 76},
-        {"name": "reject.txt", "size": 6118964},
+        {"name": "reject.txt", "size": 6129554},
         {"name": "reject.txt.sha256sum", "size": 77},
         {"name": "telegramcidr.txt", "size": 274},
         {"name": "telegramcidr.txt.sha256sum", "size": 83},
@@ -80,11 +80,11 @@
       "description": "Android CN Apps & Games Direct Rule Sets",
       "license": "AGPL-3.0",
       "path": "direct-android-ruleset",
-      "total_size": 435888,
+      "total_size": 434920,
       "files": [
-        {"name": "APP.mutated.yaml", "size": 171222},
+        {"name": "APP.mutated.yaml", "size": 169994},
         {"name": "APP.mutated.yaml.sha256sum", "size": 83},
-        {"name": "GAME.mutated.yaml", "size": 264499},
+        {"name": "GAME.mutated.yaml", "size": 264759},
         {"name": "GAME.mutated.yaml.sha256sum", "size": 84}
       ]
     },
