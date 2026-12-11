@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-10T12:14:01Z",
+  "updated_at": "2026-12-11T12:57:36Z",
   "projects": [
     {
       "name": "MetaCubeX/meta-rules-dat",
       "description": "GeoIP / GeoSite Database",
       "license": "GPL-3.0",
       "path": "meta-rules-dat",
-      "total_size": 72598978,
+      "total_size": 72602555,
       "files": [
-        {"name": "BundleMRS.7z", "size": 9459540},
+        {"name": "BundleMRS.7z", "size": 9482950},
         {"name": "BundleMRS.7z.sha256sum", "size": 79},
-        {"name": "GeoLite2-ASN.mmdb", "size": 9099229},
+        {"name": "GeoLite2-ASN.mmdb", "size": 9076527},
         {"name": "GeoLite2-ASN.mmdb.sha256sum", "size": 84},
-        {"name": "country-lite.mmdb", "size": 406141},
+        {"name": "country-lite.mmdb", "size": 406951},
         {"name": "country-lite.mmdb.sha256sum", "size": 84},
         {"name": "country.mmdb", "size": 7583569},
         {"name": "country.mmdb.sha256sum", "size": 79},
-        {"name": "geoip-lite.dat", "size": 211927},
+        {"name": "geoip-lite.dat", "size": 212453},
         {"name": "geoip-lite.dat.sha256sum", "size": 81},
-        {"name": "geoip-lite.db", "size": 405957},
+        {"name": "geoip-lite.db", "size": 406665},
         {"name": "geoip-lite.db.sha256sum", "size": 80},
-        {"name": "geoip-lite.metadb", "size": 408339},
+        {"name": "geoip-lite.metadb", "size": 409041},
         {"name": "geoip-lite.metadb.sha256sum", "size": 84},
         {"name": "geoip.dat", "size": 16427050},
         {"name": "geoip.dat.sha256sum", "size": 76},
@@ -32,9 +32,9 @@
         {"name": "geosite-lite.dat.sha256sum", "size": 83},
         {"name": "geosite-lite.db", "size": 284035},
         {"name": "geosite-lite.db.sha256sum", "size": 82},
-        {"name": "geosite.dat", "size": 4373454},
+        {"name": "geosite.dat", "size": 4373502},
         {"name": "geosite.dat.sha256sum", "size": 78},
-        {"name": "geosite.db", "size": 7059209},
+        {"name": "geosite.db", "size": 7059284},
         {"name": "geosite.db.sha256sum", "size": 77}
       ]
     },
@@ -43,15 +43,15 @@
       "description": "Rule Sets (RULE-SET)",
       "license": "GPL-3.0",
       "path": "clash-rules",
-      "total_size": 9251163,
+      "total_size": 9260459,
       "files": [
         {"name": "apple.txt", "size": 5424},
         {"name": "apple.txt.sha256sum", "size": 76},
         {"name": "applications.txt", "size": 2821},
         {"name": "applications.txt.sha256sum", "size": 83},
-        {"name": "cncidr.txt", "size": 119145},
+        {"name": "cncidr.txt", "size": 119693},
         {"name": "cncidr.txt.sha256sum", "size": 77},
-        {"name": "direct.txt", "size": 2243520},
+        {"name": "direct.txt", "size": 2241983},
         {"name": "direct.txt.sha256sum", "size": 77},
         {"name": "gfw.txt", "size": 96240},
         {"name": "gfw.txt.sha256sum", "size": 74},
@@ -67,7 +67,7 @@
         {"name": "private.txt.sha256sum", "size": 78},
         {"name": "proxy.txt", "size": 621992},
         {"name": "proxy.txt.sha256sum", "size": 76},
-        {"name": "reject.txt", "size": 6140132},
+        {"name": "reject.txt", "size": 6150417},
         {"name": "reject.txt.sha256sum", "size": 77},
         {"name": "telegramcidr.txt", "size": 274},
         {"name": "telegramcidr.txt.sha256sum", "size": 83},
@@ -80,11 +80,11 @@
       "description": "Android CN Apps & Games Direct Rule Sets",
       "license": "AGPL-3.0",
       "path": "direct-android-ruleset",
-      "total_size": 436908,
+      "total_size": 436546,
       "files": [
-        {"name": "APP.mutated.yaml", "size": 171463},
+        {"name": "APP.mutated.yaml", "size": 171271},
         {"name": "APP.mutated.yaml.sha256sum", "size": 83},
-        {"name": "GAME.mutated.yaml", "size": 265278},
+        {"name": "GAME.mutated.yaml", "size": 265108},
         {"name": "GAME.mutated.yaml.sha256sum", "size": 84}
       ]
     },
@@ -93,9 +93,9 @@
       "description": "Clash Meta Dashboard (Web UI)",
       "license": "MIT",
       "path": "metacubexd",
-      "total_size": 2578829,
+      "total_size": 2658207,
       "files": [
-        {"name": "metacubexd-gh-pages.zip", "size": 2578739},
+        {"name": "metacubexd-gh-pages.zip", "size": 2658117},
         {"name": "metacubexd-gh-pages.zip.sha256sum", "size": 90}
       ]
     }
