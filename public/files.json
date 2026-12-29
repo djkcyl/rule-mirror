@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-28T04:00:10Z",
+  "updated_at": "2026-12-29T05:23:40Z",
   "projects": [
     {
       "name": "MetaCubeX/meta-rules-dat",
       "description": "GeoIP / GeoSite Database",
       "license": "GPL-3.0",
       "path": "meta-rules-dat",
-      "total_size": 74377296,
+      "total_size": 74393996,
       "files": [
-        {"name": "BundleMRS.7z", "size": 9726907},
+        {"name": "BundleMRS.7z", "size": 9740026},
         {"name": "BundleMRS.7z.sha256sum", "size": 79},
         {"name": "GeoLite2-ASN.mmdb", "size": 9094343},
         {"name": "GeoLite2-ASN.mmdb.sha256sum", "size": 84},
@@ -28,13 +28,13 @@
         {"name": "geoip.db.sha256sum", "size": 75},
         {"name": "geoip.metadb", "size": 8595934},
         {"name": "geoip.metadb.sha256sum", "size": 79},
-        {"name": "geosite-lite.dat", "size": 376982},
+        {"name": "geosite-lite.dat", "size": 376440},
         {"name": "geosite-lite.dat.sha256sum", "size": 83},
-        {"name": "geosite-lite.db", "size": 624471},
+        {"name": "geosite-lite.db", "size": 624528},
         {"name": "geosite-lite.db.sha256sum", "size": 82},
-        {"name": "geosite.dat", "size": 4398331},
+        {"name": "geosite.dat", "size": 4399553},
         {"name": "geosite.dat.sha256sum", "size": 78},
-        {"name": "geosite.db", "size": 7196718},
+        {"name": "geosite.db", "size": 7199562},
         {"name": "geosite.db.sha256sum", "size": 77}
       ]
     },
@@ -43,7 +43,7 @@
       "description": "Rule Sets (RULE-SET)",
       "license": "GPL-3.0",
       "path": "clash-rules",
-      "total_size": 9411259,
+      "total_size": 9518912,
       "files": [
         {"name": "apple.txt", "size": 5424},
         {"name": "apple.txt.sha256sum", "size": 76},
@@ -51,7 +51,7 @@
         {"name": "applications.txt.sha256sum", "size": 83},
         {"name": "cncidr.txt", "size": 119249},
         {"name": "cncidr.txt.sha256sum", "size": 77},
-        {"name": "direct.txt", "size": 2224023},
+        {"name": "direct.txt", "size": 2237059},
         {"name": "direct.txt.sha256sum", "size": 77},
         {"name": "gfw.txt", "size": 97333},
         {"name": "gfw.txt.sha256sum", "size": 74},
@@ -65,9 +65,9 @@
         {"name": "lancidr.txt.sha256sum", "size": 78},
         {"name": "private.txt", "size": 3543},
         {"name": "private.txt.sha256sum", "size": 78},
-        {"name": "proxy.txt", "size": 607127},
+        {"name": "proxy.txt", "size": 610903},
         {"name": "proxy.txt.sha256sum", "size": 76},
-        {"name": "reject.txt", "size": 6333393},
+        {"name": "reject.txt", "size": 6424234},
         {"name": "reject.txt.sha256sum", "size": 77},
         {"name": "telegramcidr.txt", "size": 274},
         {"name": "telegramcidr.txt.sha256sum", "size": 83},
@@ -80,11 +80,11 @@
       "description": "Android CN Apps & Games Direct Rule Sets",
       "license": "AGPL-3.0",
       "path": "direct-android-ruleset",
-      "total_size": 438519,
+      "total_size": 438372,
       "files": [
-        {"name": "APP.mutated.yaml", "size": 171856},
+        {"name": "APP.mutated.yaml", "size": 171769},
         {"name": "APP.mutated.yaml.sha256sum", "size": 83},
-        {"name": "GAME.mutated.yaml", "size": 266496},
+        {"name": "GAME.mutated.yaml", "size": 266436},
         {"name": "GAME.mutated.yaml.sha256sum", "size": 84}
       ]
     },
