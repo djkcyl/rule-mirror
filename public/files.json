@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01T04:45:58Z",
+  "updated_at": "2027-01-02T04:13:10Z",
   "projects": [
     {
       "name": "MetaCubeX/meta-rules-dat",
       "description": "GeoIP / GeoSite Database",
       "license": "GPL-3.0",
       "path": "meta-rules-dat",
-      "total_size": 74506155,
+      "total_size": 74495476,
       "files": [
-        {"name": "BundleMRS.7z", "size": 9764503},
+        {"name": "BundleMRS.7z", "size": 9753508},
         {"name": "BundleMRS.7z.sha256sum", "size": 79},
         {"name": "GeoLite2-ASN.mmdb", "size": 9099868},
         {"name": "GeoLite2-ASN.mmdb.sha256sum", "size": 84},
@@ -32,9 +32,9 @@
         {"name": "geosite-lite.dat.sha256sum", "size": 83},
         {"name": "geosite-lite.db", "size": 629615},
         {"name": "geosite-lite.db.sha256sum", "size": 82},
-        {"name": "geosite.dat", "size": 4410457},
+        {"name": "geosite.dat", "size": 4410574},
         {"name": "geosite.dat.sha256sum", "size": 78},
-        {"name": "geosite.db", "size": 7218745},
+        {"name": "geosite.db", "size": 7218944},
         {"name": "geosite.db.sha256sum", "size": 77}
       ]
     },
@@ -43,7 +43,7 @@
       "description": "Rule Sets (RULE-SET)",
       "license": "GPL-3.0",
       "path": "clash-rules",
-      "total_size": 9551666,
+      "total_size": 9561721,
       "files": [
         {"name": "apple.txt", "size": 5424},
         {"name": "apple.txt.sha256sum", "size": 76},
@@ -67,7 +67,7 @@
         {"name": "private.txt.sha256sum", "size": 78},
         {"name": "proxy.txt", "size": 611295},
         {"name": "proxy.txt.sha256sum", "size": 76},
-        {"name": "reject.txt", "size": 6455135},
+        {"name": "reject.txt", "size": 6465190},
         {"name": "reject.txt.sha256sum", "size": 77},
         {"name": "telegramcidr.txt", "size": 274},
         {"name": "telegramcidr.txt.sha256sum", "size": 83},
@@ -80,11 +80,11 @@
       "description": "Android CN Apps & Games Direct Rule Sets",
       "license": "AGPL-3.0",
       "path": "direct-android-ruleset",
-      "total_size": 439397,
+      "total_size": 440135,
       "files": [
-        {"name": "APP.mutated.yaml", "size": 171528},
+        {"name": "APP.mutated.yaml", "size": 171484},
         {"name": "APP.mutated.yaml.sha256sum", "size": 83},
-        {"name": "GAME.mutated.yaml", "size": 267702},
+        {"name": "GAME.mutated.yaml", "size": 268484},
         {"name": "GAME.mutated.yaml.sha256sum", "size": 84}
       ]
     },
